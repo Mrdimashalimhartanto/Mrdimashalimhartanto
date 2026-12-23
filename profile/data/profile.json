@@ -148,6 +148,13 @@
       "stack": ["Quarkus", "Apache Kafka", "SQL Server"],
       "repo": null,
       "url": null
+    },
+    {
+      "name": "API Stock",
+      "description": "API Stock adalah layanan backend berbasis Quarkus untuk mengelola saldo, reservasi, dan riwayat pergerakan stok (stock ledger) secara akurat di SQL Server. Dirancang untuk menangani transaksi berkonkurensi tinggi dengan kontrol locking dan idempotensi guna mencegah overselling atau duplikasi mutasi, serta terintegrasi dengan Apache Kafka untuk menyiarkan perubahan stok secara asinkron ke layanan terkait (seperti distribusi, order, dan pelaporan) tanpa mengunci alur utama.",
+      "stack": ["Quarkus", "Apache Kafka", "SQL Server"],
+      "repo": null,
+      "url": null
     }
   ],
   "skills": {

@@ -33,6 +33,6 @@
 <g transform="translate(8 8)">
 <path d="M42 0H842C880.22 0 884 3.78 884 42V42C884 80.22 880.22 84 842 84H42C3.78 84 0 80.22 0 42V42C0 3.78 3.78 0 42 0Z" fill="#161616" stroke="#2A2A2A" stroke-width="1"/>
 <g clip-path="url(#card)"></g>
-<g class="rise" style="animation-delay:0.00s"><text x="62" y="52" font-family="PDisplay" font-size="30" letter-spacing="-1.05" fill="#F4F1EA">Featured projects</text></g><g class="fade" style="animation-delay:0.06s"><text x="852" y="50" font-family="PMono" font-size="11.5" letter-spacing="0.92" fill="#77746E" text-anchor="end">8 picks · click a card to open it</text></g><g class="spin" style="animation-delay:0.12s"><path d="M42 31C44.42 39.58 44.42 39.58 53 42C44.42 44.42 44.42 44.42 42 53C39.58 44.42 39.58 44.42 31 42C39.58 39.58 39.58 39.58 42 31Z" fill="#CDF564"/></g>
+<g class="rise" style="animation-delay:0.00s"><text x="62" y="52" font-family="PDisplay" font-size="30" letter-spacing="-1.05" fill="#F4F1EA">Featured projects</text></g><g class="fade" style="animation-delay:0.06s"><text x="852" y="50" font-family="PMono" font-size="11.5" letter-spacing="0.92" fill="#77746E" text-anchor="end">9 picks · click a card to open it</text></g><g class="spin" style="animation-delay:0.12s"><path d="M42 31C44.42 39.58 44.42 39.58 53 42C44.42 44.42 44.42 44.42 42 53C39.58 44.42 39.58 44.42 31 42C39.58 39.58 39.58 39.58 42 31Z" fill="#CDF564"/></g>
 </g>
 </svg>

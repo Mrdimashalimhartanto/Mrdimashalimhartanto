@@ -258,7 +258,7 @@
   "projects_auto": {
     "enabled": true,
     "limit": 6,
-    "exclude": ["Mrdimashalimhartanto", "dimashalimh"],
+    "exclude": ["Mrdimashalimhartanto", "dimashalimh", "employee-leave-nextjs", "employee-leave-nestjs"],
     "note": "Generator lists recently-pushed own non-fork PUBLIC repos not already featured. Private repos appear only if listed in projects[] (opt-in)."
   },
   "now": "Optimizing RAG pipelines, Kafka-backed gold inventory workflows, and high-concurrency relational database patterns.",

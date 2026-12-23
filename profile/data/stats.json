@@ -23,7 +23,7 @@
     },
     {
       "year": 2026,
-      "count": 44
+      "count": 45
     }
   ],
   "oss": {
@@ -44,16 +44,16 @@
   "followers": 0,
   "following": 4,
   "allTime": {
-    "contributions": 56,
-    "commits": 45,
+    "contributions": 57,
+    "commits": 46,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 44,
-    "commits": 37,
+    "contributions": 45,
+    "commits": 38,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
@@ -1886,13 +1886,13 @@
       },
       {
         "date": "2026-12-23",
-        "contributionCount": 17,
+        "contributionCount": 18,
         "weekday": 3
       }
     ],
     "languageWeights": [
       {
-        "weight": 15,
+        "weight": 16,
         "edges": [
           {
             "size": 109730,
@@ -2321,22 +2321,6 @@
       "language": "Dart",
       "stars": 0,
       "pushedAt": "2026-02-08"
-    },
-    {
-      "name": "employee-leave-nextjs",
-      "url": "https://github.com/Mrdimashalimhartanto/employee-leave-nextjs",
-      "description": null,
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-01-17"
-    },
-    {
-      "name": "employee-leave-nestjs",
-      "url": "https://github.com/Mrdimashalimhartanto/employee-leave-nestjs",
-      "description": null,
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-01-17"
     }
   ],
   "projects": {},

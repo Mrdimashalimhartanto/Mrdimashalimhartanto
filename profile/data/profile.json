@@ -122,15 +122,29 @@
       "url": null
     },
     {
-      "name": "Service API Mint",
+      "name": "API Mint",
       "description": "API Mint adalah layanan backend dan antarmuka API untuk mengelola siklus pencetakan (minting) serta distribusi unit/aset secara terstruktur—mencakup orkestrasi permintaan cetak, pembaruan stok, pencatatan status transaksi, dan konektivitas dengan layanan internal seperti inventori emas dan asisten RAG. Dirancang agar kegagalan pada satu tahap transaksi tidak mengunci alur inventori utama, menjaga konsistensi data, serta memudahkan audit operasional.",
       "stack": ["Quarkus", "Apache Kafka", "SQL Server"],
       "repo": null,
       "url": null
     },
     {
-      "name": "Service API Auth",
+      "name": "API Auth",
       "description": "Centralized authentication and authorization service built with Quarkus, Apache Kafka, and SQL Server for token lifecycle management, RBAC enforcement, and auditable security events.",
+      "stack": ["Quarkus", "Apache Kafka", "SQL Server"],
+      "repo": null,
+      "url": null
+    },
+    {
+      "name": "API Adapter",
+      "description": "API Adapter adalah layanan integration layer berbasis Quarkus yang berfungsi menerjemahkan, memetakan, dan menstandarkan kontrak API antara sistem internal dan layanan eksternal/legacy. Menggunakan Apache Kafka untuk distribusi event asinkron serta SQL Server untuk pencatatan status integrasi, retry log, dan audit trail—memastikan perubahan skema di satu sisi tidak merusak layanan lain dan alur transaksi tetap andal saat terjadi lonjakan beban atau gangguan downstream.",
+      "stack": ["Quarkus", "Apache Kafka", "SQL Server"],
+      "repo": null,
+      "url": null
+    },
+    {
+      "name": "API Parameter",
+      "description": "API Parameter adalah layanan backend terpusat berbasis Quarkus untuk mengelola data master, parameter bisnis, dan konfigurasi dinamis lintas layanan—seperti limit transaksi, kode referensi, dan aturan operasional—yang disimpan di SQL Server. Menggunakan Apache Kafka untuk menyiarkan setiap perubahan parameter secara asinkron ke seluruh layanan terkait agar cache tetap sinkron tanpa perlu restart aplikasi, sekaligus menjaga jejak audit perubahan yang lengkap.",
       "stack": ["Quarkus", "Apache Kafka", "SQL Server"],
       "repo": null,
       "url": null

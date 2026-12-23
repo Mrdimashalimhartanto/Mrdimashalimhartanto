@@ -53,8 +53,45 @@
       ]
     }
   ],
-  "education": [],
-  "certifications": [],
+  "education": [
+    {
+      "degree": "Bachelor's Degree",
+      "school": "Universitas Darma Persada",
+      "year": "2016 – 2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Docker Essentials: A Developer Introduction",
+      "issuer": "IBM",
+      "year": "2026"
+    },
+    {
+      "name": "Building AI-Powered Search with MongoDB Vector Search",
+      "issuer": "MongoDB",
+      "year": "2025"
+    },
+    {
+      "name": "From Relational Model (SQL) to MongoDB's Document Model",
+      "issuer": "MongoDB",
+      "year": "2025"
+    },
+    {
+      "name": "Laravel 11, Filament, Service Repository Pattern: Web Tiket",
+      "issuer": "BuildWithAngga",
+      "year": "2024"
+    },
+    {
+      "name": "Learn Flutter & Adobe XD : Build a Complete Mobile App",
+      "issuer": "BuildWithAngga",
+      "year": "2022"
+    },
+    {
+      "name": "Fullstack Flutter Laravel Backend",
+      "issuer": "BuildWithAngga",
+      "year": "2021"
+    }
+  ],
   "projects": [
     {
       "name": "Facinsurance",

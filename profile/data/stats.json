@@ -23,7 +23,7 @@
     },
     {
       "year": 2026,
-      "count": 29
+      "count": 30
     }
   ],
   "oss": {
@@ -51,20 +51,20 @@
   "followers": 0,
   "following": 4,
   "allTime": {
-    "contributions": 41,
-    "commits": 30,
+    "contributions": 42,
+    "commits": 33,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
-    "restricted": 0
+    "restricted": 14
   },
   "recent": {
-    "contributions": 29,
-    "commits": 22,
+    "contributions": 30,
+    "commits": 24,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
-    "restricted": 0,
+    "restricted": 5,
     "days": [
       {
         "date": "2025-12-23",
@@ -1893,7 +1893,7 @@
       },
       {
         "date": "2026-12-23",
-        "contributionCount": 2,
+        "contributionCount": 3,
         "weekday": 3
       }
     ],
@@ -1947,53 +1947,6 @@
             "size": 125,
             "node": {
               "name": "Kotlin"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 4,
-        "edges": [
-          {
-            "size": 740098,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 175192,
-            "node": {
-              "name": "Python"
-            }
-          },
-          {
-            "size": 7564,
-            "node": {
-              "name": "Shell"
-            }
-          },
-          {
-            "size": 5756,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 4601,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 1326,
-            "node": {
-              "name": "Makefile"
-            }
-          },
-          {
-            "size": 1085,
-            "node": {
-              "name": "HTML"
             }
           }
         ]
@@ -2072,6 +2025,17 @@
         "weight": 1,
         "edges": [
           {
+            "size": 109730,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
             "size": 102085,
             "node": {
               "name": "TypeScript"
@@ -2111,15 +2075,22 @@
     ]
   },
   "repos": {
-    "total": 10,
+    "total": 8,
     "public": 8,
-    "private": 2,
+    "private": 0,
     "stars": 0,
     "forks": 0,
     "publicLanguages": [
       {
         "weight": 1,
-        "edges": []
+        "edges": [
+          {
+            "size": 109730,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
       },
       {
         "weight": 1,

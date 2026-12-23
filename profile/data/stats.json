@@ -23,7 +23,7 @@
     },
     {
       "year": 2026,
-      "count": 31
+      "count": 32
     }
   ],
   "oss": {
@@ -44,20 +44,20 @@
   "followers": 0,
   "following": 4,
   "allTime": {
-    "contributions": 43,
-    "commits": 32,
+    "contributions": 44,
+    "commits": 35,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
-    "restricted": 0
+    "restricted": 14
   },
   "recent": {
-    "contributions": 31,
-    "commits": 24,
+    "contributions": 32,
+    "commits": 26,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
-    "restricted": 0,
+    "restricted": 5,
     "days": [
       {
         "date": "2025-12-23",
@@ -1886,7 +1886,7 @@
       },
       {
         "date": "2026-12-23",
-        "contributionCount": 4,
+        "contributionCount": 5,
         "weekday": 3
       }
     ],
@@ -1945,54 +1945,7 @@
         ]
       },
       {
-        "weight": 4,
-        "edges": [
-          {
-            "size": 740098,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 175192,
-            "node": {
-              "name": "Python"
-            }
-          },
-          {
-            "size": 7564,
-            "node": {
-              "name": "Shell"
-            }
-          },
-          {
-            "size": 5756,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 4601,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 1326,
-            "node": {
-              "name": "Makefile"
-            }
-          },
-          {
-            "size": 1085,
-            "node": {
-              "name": "HTML"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 2,
+        "weight": 3,
         "edges": [
           {
             "size": 109730,
@@ -2115,9 +2068,9 @@
     ]
   },
   "repos": {
-    "total": 10,
+    "total": 8,
     "public": 8,
-    "private": 2,
+    "private": 0,
     "stars": 0,
     "forks": 0,
     "publicLanguages": [

@@ -45,19 +45,19 @@
   "following": 4,
   "allTime": {
     "contributions": 43,
-    "commits": 34,
+    "commits": 32,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
-    "restricted": 14
+    "restricted": 0
   },
   "recent": {
     "contributions": 31,
-    "commits": 25,
+    "commits": 24,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
-    "restricted": 5,
+    "restricted": 0,
     "days": [
       {
         "date": "2025-12-23",
@@ -1945,6 +1945,53 @@
         ]
       },
       {
+        "weight": 4,
+        "edges": [
+          {
+            "size": 740098,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 175192,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 7564,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 5756,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 4601,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 1326,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 1085,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
         "weight": 2,
         "edges": [
           {
@@ -2068,9 +2115,9 @@
     ]
   },
   "repos": {
-    "total": 8,
+    "total": 10,
     "public": 8,
-    "private": 0,
+    "private": 2,
     "stars": 0,
     "forks": 0,
     "publicLanguages": [

@@ -11,37 +11,7 @@
     "company": "Enterprise, Financial & Healthcare Systems",
     "since": "2024-01"
   },
-  "experience": [
-    {
-      "role": "Senior Software Engineer",
-      "company": "BRI Danareksa Sekuritas",
-      "start": "2024-01",
-      "end": null,
-      "highlights": [
-        "Developed E-Form Web multi-step registration system",
-        "Redesigned Customer Service Reframe interface using Next.js and Tailwind CSS"
-      ]
-    },
-    {
-      "role": "Frontend Software Engineer",
-      "company": "Digitraffic",
-      "start": "2024-01",
-      "end": null,
-      "highlights": [
-        "Built end-to-end eServicing Platform dashboard covering auth, policy management, renewals, and beneficiary workflows"
-      ]
-    },
-    {
-      "role": "Senior Mobile Developer",
-      "company": "STARFITNESS & WILLFITNESS",
-      "start": "2024-01",
-      "end": null,
-      "highlights": [
-        "Designed and built mobile fitness apps with membership tiers, class schedules, and trainer profiles",
-        "Implemented real-time member API synchronization"
-      ]
-    }
-  ],
+  "experience": [],
   "education": [],
   "certifications": [],
   "projects": [

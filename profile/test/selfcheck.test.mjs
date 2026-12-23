@@ -247,10 +247,18 @@ test("generated README.md: all local tiles exist, links everywhere, no emoji, no
     /\p{Extended_Pictographic}/u,
     "README contains an emoji",
   );
+  const profile = JSON.parse(
+    await readFile(path.join(ROOT, "data", "profile.json"), "utf8"),
+  );
+  const stats = JSON.parse(
+    await readFile(path.join(ROOT, "data", "stats.json"), "utf8"),
+  );
+  const hasPosts = Boolean(profile.blog_posts?.length || stats.posts?.length);
+  assert.equal(md.includes(`profile/dist/cards/post-`), hasPosts, "post tiles match blog_posts/stats.posts");
   for (const k of [
     "project-",
     "repo-",
-    "post-",
+    ...(hasPosts ? ["post-"] : []),
     "social-",
     "more-certs",
     "cta-",

@@ -11,7 +11,48 @@
     "company": "Enterprise, Financial & Healthcare Systems",
     "since": "2024-01"
   },
-  "experience": [],
+  "experience": [
+    {
+      "role": "Full-stack Developer",
+      "company": "Ciputra Life",
+      "start": "2022-05",
+      "end": "2025-12",
+      "highlights": [
+        "Built EBUY, E-PRODUCT API Suite & Facinsurance",
+        "Led eServicing dashboard & automated PDF export APIs"
+      ]
+    },
+    {
+      "role": "Mobile Application Developer",
+      "company": "AMPABA DEVELOPMENT",
+      "start": "2022-01",
+      "end": "2022-05",
+      "highlights": [
+        "Built STARFITNESS & WILLFITNESS mobile fitness apps",
+        "Built reusable design system & real-time member APIs"
+      ]
+    },
+    {
+      "role": "Web Developer",
+      "company": "BRI Danareksa Sekuritas",
+      "start": "2021-07",
+      "end": "2021-11",
+      "highlights": [
+        "Built multi-step E-Form Web with step-level KYC checks",
+        "Redesigned Customer Service Reframe (Next.js, Tailwind)"
+      ]
+    },
+    {
+      "role": "Mobile Application Developer",
+      "company": "PT.INTIMEDIKA PUSPA INDAH",
+      "start": "2020-03",
+      "end": "2021-05",
+      "highlights": [
+        "Built RISPACS platform with DICOM Send & PDF viewer",
+        "Built radiology workflow, CT scan viewer & reporting"
+      ]
+    }
+  ],
   "education": [],
   "certifications": [],
   "projects": [

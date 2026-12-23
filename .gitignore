@@ -1,0 +1,15 @@
+tmp-docs/
+node_modules/
+.DS_Store
+.env
+
+# showcase video: keep only final renders
+video/raw/
+video/**/*.log
+video/**/*.tmp
+tmp/
+*.log
+
+# videos live in GitHub Releases, not the repo
+video/*.mp4
+video/*.png

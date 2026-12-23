@@ -1,0 +1,194 @@
+{
+  "name": "Dimas Halim Hartanto",
+  "handle": "Mrdimashalimhartanto",
+  "headline": "Senior Software Engineer",
+  "tagline": "Full-stack & mobile systems with Go, Laravel, Next.js, and Flutter.",
+  "location": "Jakarta, Indonesia",
+  "summary": "Senior Software Engineer with full-stack and mobile development experience across enterprise, financial, and healthcare systems. Focused on scalable REST APIs, microservices, RAG pipelines, event-driven architecture, and high-concurrency relational databases.",
+  "availability": "Open to collaboration",
+  "current": {
+    "role": "Senior Software Engineer",
+    "company": "Enterprise, Financial & Healthcare Systems",
+    "since": "2024-01"
+  },
+  "experience": [
+    {
+      "role": "Backend & Mobile Developer (Contract)",
+      "company": "PT Perta Life Insurance (via Sanberhub)",
+      "start": "2024-01",
+      "end": null,
+      "highlights": [
+        "Updated backend software components including the Buy Product API",
+        "Tested and maintained the PertalifeCare mobile application"
+      ]
+    },
+    {
+      "role": "Full-Stack Software Engineer",
+      "company": "Ciputra Life",
+      "start": "2024-01",
+      "end": null,
+      "highlights": [
+        "Engineered Facinsurance digital insurance questionnaire platform using Laravel and Next.js",
+        "Delivered broker management REST APIs, questionnaire lifecycle operations, and automated PDF export"
+      ]
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "BRI Danareksa Sekuritas",
+      "start": "2024-01",
+      "end": null,
+      "highlights": [
+        "Developed E-Form Web multi-step registration system",
+        "Redesigned Customer Service Reframe interface using Next.js and Tailwind CSS"
+      ]
+    },
+    {
+      "role": "Frontend Software Engineer",
+      "company": "Digitraffic",
+      "start": "2024-01",
+      "end": null,
+      "highlights": [
+        "Built end-to-end eServicing Platform dashboard covering auth, policy management, renewals, and beneficiary workflows"
+      ]
+    },
+    {
+      "role": "Senior Mobile Developer",
+      "company": "STARFITNESS & WILLFITNESS",
+      "start": "2024-01",
+      "end": null,
+      "highlights": [
+        "Designed and built mobile fitness apps with membership tiers, class schedules, and trainer profiles",
+        "Implemented real-time member API synchronization"
+      ]
+    }
+  ],
+  "education": [],
+  "certifications": [],
+  "projects": [
+    {
+      "name": "Facinsurance",
+      "description": "Digital insurance questionnaire platform with broker APIs, lifecycle management, and automated PDF export.",
+      "stack": ["Laravel", "Next.js", "REST API"],
+      "repo": null,
+      "url": null
+    },
+    {
+      "name": "EBUY & E-PRODUCT API Suite",
+      "description": "Digital questionnaire platform with automated validation and insurance API suite with Bearer Token auth and dynamic premium calculation.",
+      "stack": ["Laravel", "REST API", "Bearer Auth"],
+      "repo": null,
+      "url": null
+    },
+    {
+      "name": "Healthtech RISPACS",
+      "description": "Radiology Information System & PACS with DICOM Send interoperability, PDF report viewer, CT scan visualization, and radiology workflow modules.",
+      "stack": ["Next.js", "DICOM", "Web"],
+      "repo": null,
+      "url": null
+    },
+    {
+      "name": "Gold Stock IMS (Kafka)",
+      "description": "Local gold stock inventory management integrating Apache Kafka for mint request ordered and distribution workflows.",
+      "stack": ["Go", "Apache Kafka", "PostgreSQL"],
+      "repo": null,
+      "url": null
+    },
+    {
+      "name": "Mint-Service RAG Assistant",
+      "description": "Retrieval-Augmented Generation chatbot and pipeline with PyTorch test suites and prompt optimization.",
+      "stack": ["Python", "PyTorch", "RAG"],
+      "repo": null,
+      "url": null
+    }
+  ],
+  "skills": {
+    "languages": [
+      "Go",
+      "PHP",
+      "TypeScript",
+      "JavaScript",
+      "Dart",
+      "Python",
+      "SQL"
+    ],
+    "frameworks": [
+      "Laravel",
+      "Gin",
+      "NestJS",
+      "Next.js",
+      "React",
+      "Flutter",
+      "Tailwind CSS",
+      "shadcn/ui"
+    ],
+    "infra": [
+      "Docker",
+      "Colima",
+      "Google Cloud",
+      "GitLab CI/CD",
+      "n8n",
+      "Jaeger",
+      "Elasticsearch",
+      "Grafana OTel-LGTM"
+    ],
+    "databases": ["PostgreSQL", "SQL Server", "MongoDB"],
+    "tools": [
+      "Git",
+      "GitLab",
+      "GitHub",
+      "Figma",
+      "Postman",
+      "Cursor",
+      "Claude Code"
+    ]
+  },
+  "skillicons": {
+    "dev": "go,php,laravel,nextjs,react,ts,js,flutter,py,tailwind",
+    "infra": "docker,gcp,gitlab,postgres,mongo",
+    "tools": "figma,git,github,postman"
+  },
+  "socials": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Mrdimashalimhartanto",
+      "icon": "github",
+      "handle": "@Mrdimashalimhartanto"
+    }
+  ],
+  "email": "dimas.halim.hartanto@example.com",
+  "website": "https://github.com/Mrdimashalimhartanto",
+  "blog": {
+    "url": null,
+    "feed": null,
+    "sitemap": null
+  },
+  "blog_posts": [
+    {
+      "title": "Building RAG Pipelines with PyTorch Tests and Prompt Guardrails",
+      "url": "https://github.com/Mrdimashalimhartanto/dimashalimh",
+      "date": "2026-12-22"
+    }
+  ],
+  "more_projects": [],
+  "honors": [],
+  "projects_auto": {
+    "enabled": true,
+    "limit": 6,
+    "exclude": ["Mrdimashalimhartanto", "dimashalimh"],
+    "note": "Generator lists recently-pushed own non-fork PUBLIC repos not already featured. Private repos appear only if listed in projects[] (opt-in)."
+  },
+  "now": "Optimizing RAG pipelines, Kafka-backed gold inventory workflows, and high-concurrency relational database patterns.",
+  "wakatime": {
+    "user": null,
+    "url": null
+  },
+  "linkedin": {
+    "experience": null,
+    "certifications": null
+  },
+  "cv": null,
+  "oss": {
+    "exclude": [],
+    "note": "Public repos never shown on the open-source card (e.g. group capstones)."
+  }
+}

@@ -103,28 +103,35 @@
     {
       "name": "EBUY & E-PRODUCT API Suite",
       "description": "Digital questionnaire platform with automated validation and insurance API suite with Bearer Token auth and dynamic premium calculation.",
-      "stack": ["Laravel", "REST API", "Bearer Auth"],
+      "stack": ["Laravel", "REST API", "Authorization"],
       "repo": null,
       "url": null
     },
     {
       "name": "Healthtech RISPACS",
       "description": "Radiology Information System & PACS with DICOM Send interoperability, PDF report viewer, CT scan visualization, and radiology workflow modules.",
-      "stack": ["Next.js", "DICOM", "Web"],
+      "stack": ["Next.js", "DICOM", "Web", "Flutter"],
       "repo": null,
       "url": null
     },
     {
-      "name": "Gold Stock IMS (Kafka)",
-      "description": "Local gold stock inventory management integrating Apache Kafka for mint request ordered and distribution workflows.",
-      "stack": ["Go", "Apache Kafka", "PostgreSQL"],
+      "name": "Bewize Bulk Transfer",
+      "description": "LSistem pemrosesan transfer massal yang dirancang untuk validasi data, eksekusi paralel/terjadwal, serta pelacakan status transaksi yang andal dan auditabel.",
+      "stack": ["Quarkus", "Apache Kafka", "SQL Server"],
       "repo": null,
       "url": null
     },
     {
-      "name": "Mint-Service RAG Assistant",
-      "description": "Retrieval-Augmented Generation chatbot and pipeline with PyTorch test suites and prompt optimization.",
-      "stack": ["Python", "PyTorch", "RAG"],
+      "name": "Service API Mint",
+      "description": "API Mint adalah layanan backend dan antarmuka API untuk mengelola siklus pencetakan (minting) serta distribusi unit/aset secara terstruktur—mencakup orkestrasi permintaan cetak, pembaruan stok, pencatatan status transaksi, dan konektivitas dengan layanan internal seperti inventori emas dan asisten RAG. Dirancang agar kegagalan pada satu tahap transaksi tidak mengunci alur inventori utama, menjaga konsistensi data, serta memudahkan audit operasional.",
+      "stack": ["Quarkus", "Apache Kafka", "SQL Server"],
+      "repo": null,
+      "url": null
+    },
+    {
+      "name": "Service API Auth",
+      "description": "Centralized authentication and authorization service built with Quarkus, Apache Kafka, and SQL Server for token lifecycle management, RBAC enforcement, and auditable security events.",
+      "stack": ["Quarkus", "Apache Kafka", "SQL Server"],
       "repo": null,
       "url": null
     }

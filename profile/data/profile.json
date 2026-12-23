@@ -159,7 +159,7 @@
   ],
   "skills": {
     "languages": [
-      "Go",
+      "Quarkus",
       "PHP",
       "TypeScript",
       "JavaScript",
@@ -169,7 +169,8 @@
     ],
     "frameworks": [
       "Laravel",
-      "Gin",
+      "Java",
+      "JavaScript",
       "NestJS",
       "Next.js",
       "React",
@@ -199,19 +200,37 @@
     ]
   },
   "skillicons": {
-    "dev": "go,php,laravel,nextjs,react,ts,js,flutter,py,tailwind",
-    "infra": "docker,gcp,gitlab,postgres,mongo",
-    "tools": "figma,git,github,postman"
+    "dev": "go,php,laravel,nextjs,react,ts,js,kotlin,py,tailwind,nodejs,html,css",
+    "infra": "docker,kubernetes,githubactions,grafana,prometheus,nginx,linux,ubuntu,rabbitmq,postgres,mysql,redis,gcp,supabase",
+    "tools": "figma,git,github,vscode,idea,phpstorm,webstorm,pycharm,androidstudio,postman,npm"
   },
   "socials": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/dimashalimhartanto/",
+      "icon": "linkedin",
+      "handle": "in/dimashalimhartanto"
+    },
     {
       "label": "GitHub",
       "url": "https://github.com/Mrdimashalimhartanto",
       "icon": "github",
       "handle": "@Mrdimashalimhartanto"
+    },
+    {
+      "label": "X",
+      "url": "https://twitter.com/ilramadhan_",
+      "icon": "x",
+      "handle": "@ilramadhan_"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/dimashalimh",
+      "icon": "instagram",
+      "handle": "@dimashalimh"
     }
   ],
-  "email": "dimas.halim.hartanto@example.com",
+  "email": "dimashalim0212@gmail.com",
   "website": "https://github.com/Mrdimashalimhartanto",
   "blog": {
     "url": null,

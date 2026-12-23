@@ -13,26 +13,6 @@
   },
   "experience": [
     {
-      "role": "Backend & Mobile Developer (Contract)",
-      "company": "PT Perta Life Insurance (via Sanberhub)",
-      "start": "2024-01",
-      "end": null,
-      "highlights": [
-        "Updated backend software components including the Buy Product API",
-        "Tested and maintained the PertalifeCare mobile application"
-      ]
-    },
-    {
-      "role": "Full-Stack Software Engineer",
-      "company": "Ciputra Life",
-      "start": "2024-01",
-      "end": null,
-      "highlights": [
-        "Engineered Facinsurance digital insurance questionnaire platform using Laravel and Next.js",
-        "Delivered broker management REST APIs, questionnaire lifecycle operations, and automated PDF export"
-      ]
-    },
-    {
       "role": "Senior Software Engineer",
       "company": "BRI Danareksa Sekuritas",
       "start": "2024-01",

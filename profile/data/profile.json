@@ -200,8 +200,8 @@
     ]
   },
   "skillicons": {
-    "dev": "go,php,laravel,nextjs,react,ts,js,kotlin,py,tailwind,nodejs,html,css",
-    "infra": "docker,kubernetes,githubactions,grafana,prometheus,nginx,linux,ubuntu,rabbitmq,postgres,mysql,redis,gcp,supabase",
+    "dev": "go,php,laravel,nextjs,react,ts,js,py,tailwind,nodejs,html,css",
+    "infra": "docker,kubernetes,grafana,nginx,linux,ubuntu,rabbitmq,postgres,mysql,redis,gcp",
     "tools": "figma,git,github,vscode,idea,phpstorm,webstorm,pycharm,androidstudio,postman,npm"
   },
   "socials": [
@@ -216,12 +216,6 @@
       "url": "https://github.com/Mrdimashalimhartanto",
       "icon": "github",
       "handle": "@Mrdimashalimhartanto"
-    },
-    {
-      "label": "X",
-      "url": "https://twitter.com/ilramadhan_",
-      "icon": "x",
-      "handle": "@ilramadhan_"
     },
     {
       "label": "Instagram",
